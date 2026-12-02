@@ -10,7 +10,7 @@
 </div>
 
 <!-- agentopt-series-line:start -->
-> 🧭 **SkillLens is part of the AgentOpt series**, which covers each part of an agent system: **SkillLens** · [SkillOpt](https://microsoft.github.io/SkillOpt/) · [Resource2Skill](https://microsoft.github.io/Resource2Skill/) · [EnvOpt](https://microsoft.github.io/EnvOpt/) · [EvalOpt](https://microsoft.github.io/EvalOpt/) · [Freehand](https://microsoft.github.io/FreeHand/). See [AgentOpt series](#-agentopt-series).
+> 🧭 **SkillLens is part of the AgentOpt series**, which covers each part of an agent system: **SkillLens** · [SkillOpt](https://microsoft.github.io/SkillOpt/) · [Resource2Skill](https://microsoft.github.io/Resource2Skill/) · [EnvOpt](https://microsoft.github.io/EnvOpt/) · [EvalOpt](https://microsoft.github.io/EvalOpt/) · [Freehand](https://microsoft.github.io/FreeHand/). See the [AgentOpt series page](https://microsoft.github.io/SkillOpt/agentopt/).
 <!-- agentopt-series-line:end -->
 
 ## ✨ Overview
@@ -139,7 +139,7 @@ SkillLens is part of the **AgentOpt** series from Microsoft Research. Each proje
 | EvalOpt | Evolves evaluators for open-ended tasks from human feedback | [arXiv](https://arxiv.org/abs/2612.02431) | [Code](https://github.com/microsoft/EvalOpt) | [Project page](https://microsoft.github.io/EvalOpt/) |
 | Freehand | An agent harness that leaves the decisions to the model | [arXiv](https://arxiv.org/abs/2612.02442) | [Code](https://github.com/microsoft/FreeHand) | [Project page](https://microsoft.github.io/FreeHand/) |
 
-More AgentOpt projects are on the way.
+More AgentOpt projects are on the way. Overview: [AgentOpt series page](https://microsoft.github.io/SkillOpt/agentopt/).
 <!-- agentopt-series:end -->
 
 ## 📄 Citation
