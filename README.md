@@ -9,6 +9,10 @@
 
 </div>
 
+<!-- agentopt-series-line:start -->
+> 🧭 **SkillLens is part of the AgentOpt series**, which covers each part of an agent system: **SkillLens** · [SkillOpt](https://microsoft.github.io/SkillOpt/) · [Resource2Skill](https://microsoft.github.io/Resource2Skill/) · [EnvOpt](https://microsoft.github.io/EnvOpt/) · [EvalOpt](https://microsoft.github.io/EvalOpt/) · [Freehand](https://microsoft.github.io/FreeHand/). See [AgentOpt series](#-agentopt-series).
+<!-- agentopt-series-line:end -->
+
 ## ✨ Overview
 
 <p align="center">
@@ -120,6 +124,23 @@ extraction:
 
 For Azure: set `AZURE_OPENAI_ENDPOINT` + (`AZURE_OPENAI_API_KEY` or `AZURE_CLIENT_ID` for Managed Identity) in `.env`. For per-model endpoint routing, set `AZURE_DEPLOYMENT_MAP` to a JSON dict mapping model name → `{endpoint, api_version}`.
 
+
+<!-- agentopt-series:start -->
+## 🧭 AgentOpt Series
+
+SkillLens is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent system: its skills, its training environments, the evaluator that judges it, or the harness it runs in. Projects are listed by release date.
+
+| Project | What it does | Paper | Code | Project page |
+|---|---|---|---|---|
+| **SkillLens** (this repo) | Studies what makes model-generated skills useful, from experience to extraction to use | [arXiv](https://arxiv.org/abs/2605.23899) | [Code](https://github.com/microsoft/SkillLens) | [Project page](https://microsoft.github.io/SkillLens/) |
+| SkillOpt | Trains reusable natural-language skills for frozen agents | [arXiv](https://arxiv.org/abs/2605.23904) | [Code](https://github.com/microsoft/SkillOpt) | [Project page](https://microsoft.github.io/SkillOpt/) |
+| Resource2Skill | Distills human tutorials and resources into executable agent skills | [arXiv](https://arxiv.org/abs/2606.29538) | [Code](https://github.com/microsoft/Resource2Skill) | [Project page](https://microsoft.github.io/Resource2Skill/) |
+| EnvOpt | Builds the training environments an agent needs | [arXiv](https://arxiv.org/abs/2611.41901) | [Code](https://github.com/microsoft/EnvOpt) | [Project page](https://microsoft.github.io/EnvOpt/) |
+| EvalOpt | Evolves evaluators for open-ended tasks from human feedback | [arXiv](https://arxiv.org/abs/2612.02431) | [Code](https://github.com/microsoft/EvalOpt) | [Project page](https://microsoft.github.io/EvalOpt/) |
+| Freehand | An agent harness that leaves the decisions to the model | [arXiv](https://arxiv.org/abs/2612.02442) | [Code](https://github.com/microsoft/FreeHand) | [Project page](https://microsoft.github.io/FreeHand/) |
+
+More AgentOpt projects are on the way.
+<!-- agentopt-series:end -->
 
 ## 📄 Citation
 
